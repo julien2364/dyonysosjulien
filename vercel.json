@@ -323,6 +323,10 @@
     {
       "source": "/pilotage-etsy",
       "destination": "/api/pilotage-project-page?slug=etsy"
+    },
+    {
+      "source": "/barometer",
+      "destination": "https://odoo.dyonysos.fr/barometer"
     }
   ],
   "headers": [
